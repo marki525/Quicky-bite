@@ -69,27 +69,23 @@ footer li{
 
 }
 #searchBarContainer{
-  display:none;/*hides the search bar, flex container value*/
-  background-color: #F59E0B;
-  width: 35%;
-  height: 1.5rem;
+  display:flex;/*hides the search bar, flex container value*/
   justify-content: center;
   border-radius: 15px;
-  position:fixed;
-  top: 3.5rem;
-  right: 0;
+  
 }
 #searchBar{
+  max-width: 300px;
+  width: 35rem;
+  height: 3rem;
+  border-radius: 10px;
+  margin-top: 2rem;
+  border:1px solid #2a4058;
+  outline: 0;
+  background:#17283b;
  
-  width: 100%;
-  height: 80%;
-  
-  border:none;
-  border-bottom: 2px solid #0F1C2E;
-  padding: 0.5rem;
-  background-color: #F59E0B;
-  color: #0F1C2E;
 }
+
 
 /*banner*/
 #banner img{
@@ -132,7 +128,7 @@ footer li{
 
 /*menus*/
 #menu1{
-  display: block;/*para sa display ng menu1*/
+  display:block;/*para sa display ng menu1*/
 }
 /*shops menu*/
 #jollibeeMenu{
@@ -250,7 +246,7 @@ margin: 0;
 padding: 0;
 }
 
-
+/*carts css*/
 #cartBtn{
   position: fixed;
   bottom: 3rem;
@@ -265,16 +261,15 @@ padding: 0;
 }
 
 #cart{
-  height: 100%;
-  width: 100%;
-  display:none;
+  
+  display:flex;
   margin-top: 3rem;
   flex-direction: column;
   justify-content: flex-end;
 }
-#cartItem{
+/* #cartItem{
  
-}
+} */
 .itemsInCart{
   background-color:#26476D;
   border-radius: 10px;
@@ -290,7 +285,7 @@ padding: 0;
 
 #cart h2{
   font-size: 2rem;
-  text-align: center;
+  
   margin: 0;
   padding: 0;
 }

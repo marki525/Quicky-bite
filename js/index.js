@@ -47,6 +47,9 @@ const jollyYumburger = document.getElementById("jollyYumburger")
 let jollibeeMenuItems = [
    jollyChickenjoy, jollySpaghetti, jollyBurgerSteak, jollyBurgerSteakWithRice, jollyChickenNuggets, jollyYumburger
 ]
+let jollyItems=[
+  
+]//this array is for template of product card
 let addedToCart=[];
 
 function openShopMenu(menu, shopName){
@@ -65,7 +68,6 @@ function exitShopMenu(menu){
    mainMenu.style.display="block";
    titleName.textContent="Quick Bite Shop";
    header.style.position="fixed";
-   searchBarContainer.style.display="none";
    menuStatus="main";
    cart.style.display="none";
    
@@ -79,14 +81,7 @@ kuyaj.addEventListener("click", () => openShopMenu(kuyaJMenu, "Kuya J"))
 greenwich.addEventListener("click", () => openShopMenu(greenWichMenu, "GreenWich"))
 starbucks.addEventListener("click", () => openShopMenu(starbucksMenu, "StarBucks"))
 
-searchIcon.addEventListener("click", () => {
-   if(searchBarContainer.style.display === "none"){
-      searchBarContainer.style.display = "flex";
-   }
-   else{
-      searchBarContainer.style.display="none";
-   }
-})
+
 
 cartBtn.addEventListener("click", function() {
    console.log(footer)
