@@ -24,10 +24,13 @@ const shops=document.getElementById("shops")
 const header=document.getElementById("header")
 const mainMenu=document.getElementById("menu1")
 const homeLink=document.getElementById("homeLink")
+const shopLink=document.getElementById("shopLink")
 const titleName=document.getElementById("headerTitle")
 const searchBar=document.getElementById("searchBar")
 const searchIcon=document.getElementById("searchIcon")
 const searchBarContainer=document.getElementById("searchBarContainer")
+const cartBtn=document.getElementById("cartBtn")
+const cart=document.getElementById("cart")
 
 let shopsList = [jollibeeListing, macdo, mangInasal, kfc, kuyaJ, greenWich, starbucks]
 let menuStatus="main" 
@@ -50,6 +53,7 @@ function openShopMenu(menu, shopName){
    titleName.textContent= shopName;
    header.style.position="relative";
    menuStatus=shopName;
+   
    searchBarContainer.style.display="none";
    homeLink.addEventListener("click", () => exitShopMenu(menu))
 }
@@ -61,6 +65,7 @@ function exitShopMenu(menu){
    header.style.position="fixed";
    searchBarContainer.style.display="none";
    menuStatus="main";
+   cart.style.display="none";
 }
 
 jollibee.addEventListener("click", () => openShopMenu(jollibeeMenu, "Jollibee"))
@@ -78,6 +83,15 @@ searchIcon.addEventListener("click", () => {
    else{
       searchBarContainer.style.display="none";
    }
+})
+
+cartBtn.addEventListener("click", function() {
+   cart.style.display = "block";
+   menuStatus = "cart";
+   menu1.style.display = "none";
+   titleName.textContent = "Cart";
+   homeLink.addEventListener("click", () => exitShopMenu(cart))
+
 })
 
 
