@@ -31,6 +31,7 @@ const searchIcon=document.getElementById("searchIcon")
 const searchBarContainer=document.getElementById("searchBarContainer")
 const cartBtn=document.getElementById("cartBtn")
 const cart=document.getElementById("cart")
+const cartItems=document.getElementById("cartItems")
 
 let shopsList = [jollibeeListing, macdo, mangInasal, kfc, kuyaJ, greenWich, starbucks]
 let menuStatus="main" 
@@ -46,6 +47,7 @@ const jollyYumburger = document.getElementById("jollyYumburger")
 let jollibeeMenuItems = [
    jollyChickenjoy, jollySpaghetti, jollyBurgerSteak, jollyBurgerSteakWithRice, jollyChickenNuggets, jollyYumburger
 ]
+let addedToCart=[];
 
 function openShopMenu(menu, shopName){
    menu.style.display="block";
@@ -66,6 +68,7 @@ function exitShopMenu(menu){
    searchBarContainer.style.display="none";
    menuStatus="main";
    cart.style.display="none";
+   
 }
 
 jollibee.addEventListener("click", () => openShopMenu(jollibeeMenu, "Jollibee"))
@@ -86,10 +89,12 @@ searchIcon.addEventListener("click", () => {
 })
 
 cartBtn.addEventListener("click", function() {
-   cart.style.display = "block";
+   console.log(footer)
+   cart.style.display = "flex";
    menuStatus = "cart";
    menu1.style.display = "none";
    titleName.textContent = "Cart";
+   header.style.position="relative";
    homeLink.addEventListener("click", () => exitShopMenu(cart))
 
 })
@@ -170,3 +175,7 @@ else if(menuStatus==="Jollibee"){
 
    }
 })
+
+function addProductFunc(product, price){
+
+}
