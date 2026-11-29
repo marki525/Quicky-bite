@@ -48,7 +48,7 @@ let jollibeeMenuItems = [
    jollyChickenjoy, jollySpaghetti, jollyBurgerSteak, jollyBurgerSteakWithRice, jollyChickenNuggets, jollyYumburger
 ]
 let jollyItems=[
-  
+  '<div class="box"><img src="IMG/chickenJoy.jpg" alt="food"><div class="info"><h3>Chicken Joy </h3><div class="priceBtn"><h6>604.00</h6><button type="button" name="add" value="604.00" >Add</button></div></div></div>'
 ]//this array is for template of product card
 let addedToCart=[];
 
@@ -171,6 +171,8 @@ else if(menuStatus==="Jollibee"){
    }
 })
 
-function addProductFunc(product, price){
+function addProductFuncJolly(productId, price){
+ let product=jollyItems[productId];
 
+ cartItems.innerHTML+=product
 }

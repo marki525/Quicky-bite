@@ -15,7 +15,7 @@ body{
   justify-content:space-between;
 }
 #footer{
-  display:block;
+  display:none;
   background-color: #2a2a2a;
   padding: 0;
   margin: 1rem 0 0 0;
@@ -255,37 +255,53 @@ padding: 0;
   color: #0F1C2E;
   border:none;
   padding: 0.5rem 1rem;
-  height: 3rem;
-  width: 3rem;
+  height: 5rem;
+  width: 5rem;
   border-radius: 20px;
 }
 
+
+
 #cart{
   
-  display:flex;
-  margin-top: 3rem;
+  display:none;
+  margin-top: 5rem;
   flex-direction: column;
-  justify-content: flex-end;
+  
+  gap:25rem;
 }
 /* #cartItem{
  
 } */
 .itemsInCart{
-  background-color:#26476D;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  background-color: #2a4058;
   border-radius: 10px;
   margin-top: 1rem;
   margin-right: 0;
-}
-.itemsInCart img{
-  width: 100%;
-  height: 70%;
-   border-radius: 10px;
-  margin-bottom: 0.5rem;
+  border-bottom: 3px solid #2a4058;
 }
 
-#cart h2{
-  font-size: 2rem;
+.itemsInCart div{
+  align-self: right;
+}
+.namePriceInCart{
+  color: #E8F1FA;
   
+}
+.btnInCart{
+  height: 10%;
+  width: 5%;
+  color: #0F1C2E;
+  background-color: #F59E0B;
+  border: 1px solid #17283b;
+}
+
+#carth2{
+  font-size: 2rem;
+  text-align: center;
   margin: 0;
   padding: 0;
 }
@@ -298,3 +314,12 @@ padding: 0;
   width: auto;
   border-radius: 20px;
 }
+#cartTotal{
+  border-top:2px solid #17283b;
+}
+/* <h2 class="namePriceInCart">Name</h2><!--name of product-->
+       <h3 class="namePriceInCart">00</h3><!--presyo ng product-->
+       <div>
+        <button class="btnInCart">+</button>
+        <button class="btnInCart">-</button>
+       </div> */
