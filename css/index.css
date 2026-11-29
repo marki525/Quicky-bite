@@ -64,6 +64,28 @@ footer li{
    background-color:#26476D;
 
 }
+#searchBarContainer{
+  display:none;/*hides the search bar, flex container value*/
+  background-color: #F59E0B;
+  width: 35%;
+  height: 1.5rem;
+  justify-content: center;
+  border-radius: 15px;
+  position:fixed;
+  top: 3.5rem;
+  right: 0;
+}
+#searchBar{
+ 
+  width: 100%;
+  height: 80%;
+  
+  border:none;
+  border-bottom: 2px solid #0F1C2E;
+  padding: 0.5rem;
+  background-color: #F59E0B;
+  color: #0F1C2E;
+}
 
 /*banner*/
 #banner img{

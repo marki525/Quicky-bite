@@ -1,20 +1,20 @@
 const jollibeeMenu=document.getElementById("jollibeeMenu")
-const jollibeeListing=document.getElementById("jollibeeListing")
+const jollibeeListing=document.getElementById("jollibee")
 
 const macdoMenu=document.getElementById("macdoMenu")
 const macdo=document.getElementById("macdo")
 
 const mangInasalMenu=document.getElementById("mangInasalMenu")
-const mangInasal=document.getElementById("mangInasal")
+const mangInasal=document.getElementById("manginasal")
 
 const kfcMenu=document.getElementById("kfcMenu")
 const kfc =document.getElementById("kfc")
 
 const kuyaJMenu=document.getElementById("kuyaJMenu")
-const kuyaJ=document.getElementById("kuyaJ")
+const kuyaJ=document.getElementById("kuyaj")
 
 const greenWichMenu=document.getElementById("greenWichMenu")
-const greenWich=document.getElementById("greenWich")
+const greenWich=document.getElementById("greenwich")
 
 const starbucksMenu=document.getElementById("starbucksMenu")
 const starbucks=document.getElementById("starbucks")
@@ -25,12 +25,32 @@ const header=document.getElementById("header")
 const mainMenu=document.getElementById("menu1")
 const homeLink=document.getElementById("homeLink")
 const titleName=document.getElementById("headerTitle")
+const searchBar=document.getElementById("searchBar")
+const searchIcon=document.getElementById("searchIcon")
+const searchBarContainer=document.getElementById("searchBarContainer")
+
+let shopsList = [jollibeeListing, macdo, mangInasal, kfc, kuyaJ, greenWich, starbucks]
+let menuStatus="main" 
+
+//jollibee menu
+
+const jollyChickenjoy = document.getElementById("jollyChickenjoy")
+const jollySpaghetti = document.getElementById("jollySpaghetti")
+const jollyBurgerSteak = document.getElementById("jollyBurgerSteak")
+const jollyBurgerSteakWithRice = document.getElementById("jollyBurgerSteakWithRice")
+const jollyChickenNuggets = document.getElementById("jollyChickenNuggets")
+const jollyYumburger = document.getElementById("jollyYumburger")
+let jollibeeMenuItems = [
+   jollyChickenjoy, jollySpaghetti, jollyBurgerSteak, jollyBurgerSteakWithRice, jollyChickenNuggets, jollyYumburger
+]
 
 function openShopMenu(menu, shopName){
    menu.style.display="block";
    mainMenu.style.display="none";
    titleName.textContent= shopName;
    header.style.position="relative";
+   menuStatus=shopName;
+   searchBarContainer.style.display="none";
    homeLink.addEventListener("click", () => exitShopMenu(menu))
 }
 
@@ -39,12 +59,100 @@ function exitShopMenu(menu){
    mainMenu.style.display="block";
    titleName.textContent="Quick Bite Shop";
    header.style.position="fixed";
+   searchBarContainer.style.display="none";
+   menuStatus="main";
 }
 
-jollibeeListing.addEventListener("click", () => openShopMenu(jollibeeMenu, "Jollibee"))
+jollibee.addEventListener("click", () => openShopMenu(jollibeeMenu, "Jollibee"))
 macdo.addEventListener("click", () => openShopMenu(macdoMenu, "Macdonalds"))
-mangInasal.addEventListener("click", () => openShopMenu(mangInasalMenu, "Mang Inasal"))
+manginasal.addEventListener("click", () => openShopMenu(mangInasalMenu, "Mang Inasal"))
 kfc.addEventListener("click", () => openShopMenu(kfcMenu, "KFC"))
-kuyaJ.addEventListener("click", () => openShopMenu(kuyaJMenu, "Kuya J"))
-greenWich.addEventListener("click", () => openShopMenu(greenWichMenu, "GreenWich"))
+kuyaj.addEventListener("click", () => openShopMenu(kuyaJMenu, "Kuya J"))
+greenwich.addEventListener("click", () => openShopMenu(greenWichMenu, "GreenWich"))
 starbucks.addEventListener("click", () => openShopMenu(starbucksMenu, "StarBucks"))
+
+searchIcon.addEventListener("click", () => {
+   if(searchBarContainer.style.display === "none"){
+      searchBarContainer.style.display = "flex";
+   }
+   else{
+      searchBarContainer.style.display="none";
+   }
+})
+
+
+searchBar.addEventListener("input", function(){
+   const lowerCaseSearch= searchBar.value.toLowerCase();
+   console.log(menuStatus)
+   if(menuStatus==="main"){
+      if(lowerCaseSearch === "jol"){
+      macdo.style.display="none";
+      mangInasal.style.display="none";
+      kfc.style.display="none";
+      kuyaJ.style.display="none";
+      greenWich.style.display="none";
+      starbucks.style.display="none";
+   }
+   else if(lowerCaseSearch === "mac"){
+      jollibeeListing.style.display="none";
+      mangInasal.style.display="none";
+      kfc.style.display="none";
+      kuyaJ.style.display="none";
+      greenWich.style.display="none";
+      starbucks.style.display="none";
+   }
+   else if(lowerCaseSearch === "man"){
+      jollibeeListing.style.display="none";
+      macdo.style.display="none";
+      kfc.style.display="none";
+      kuyaJ.style.display="none";
+      greenWich.style.display="none";
+      starbucks.style.display="none";
+   }
+
+   else if(lowerCaseSearch === "kfc"){
+      jollibeeListing.style.display="none";
+      macdo.style.display="none";
+      mangInasal.style.display="none";
+      kuyaJ.style.display="none";
+      greenWich.style.display="none";
+      starbucks.style.display="none";
+   }
+   else if(lowerCaseSearch === "kuya"){
+      jollibeeListing.style.display="none";
+      macdo.style.display="none";
+      mangInasal.style.display="none";
+      kfc.style.display="none";
+      greenWich.style.display="none";
+      starbucks.style.display="none";
+   }
+   else if(lowerCaseSearch === "green"){
+      jollibeeListing.style.display="none";
+      macdo.style.display="none";
+      mangInasal.style.display="none";
+      kfc.style.display="none";
+      kuyaJ.style.display="none";
+      starbucks.style.display="none";
+   }
+   else if(lowerCaseSearch === "star"){
+      jollibeeListing.style.display="none";
+      macdo.style.display="none";
+      mangInasal.style.display="none";
+      kfc.style.display="none";
+      kuyaJ.style.display="none";
+      greenWich.style.display="none";
+   }
+   else{
+      jollibeeListing.style.display="block";
+      macdo.style.display="block";
+      mangInasal.style.display="block";
+      kfc.style.display="block";
+      kuyaJ.style.display="block";
+      greenWich.style.display="block";
+      starbucks.style.display="block";
+   }
+   }
+else if(menuStatus==="Jollibee"){
+
+   }
+})
