@@ -270,7 +270,7 @@ padding: 0;
   
   gap:25rem;
 }
-/* #cartItem{
+/* #cartItems{
  
 } */
 .itemsInCart{
@@ -317,7 +317,57 @@ padding: 0;
 #cartTotal{
   border-top:2px solid #17283b;
 }
-/* <h2 class="namePriceInCart">Name</h2><!--name of product-->
+
+.menus2{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 300px));
+    grid-auto-rows: minmax(4rem, auto);
+    gap: 1rem;
+}
+.box2{
+  background-color: #2a4058;
+
+}
+.box2 img{
+height: 60%;
+width: 100%;
+}
+
+.item{
+background-color: #26476D;
+display: flex;
+flex-direction: row;
+justify-content: center;
+gap:30vw;
+border-radius: 15px;
+border-bottom: 3px #0f1c2b;
+margin-top: 1rem;
+}
+.item button{
+  height: 3rem;
+  width: 3rem;
+  font-size: 2rem;
+}
+.itemInfo{
+  display: flex;
+  flex-direction: row;
+  gap:1rem;
+}
+.itemInfo h3{
+  align-self: center;
+}
+.item div{
+  align-self: center;
+}
+.count{
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+.count h3{
+  align-self: center;
+}
+/* <div> <h2 class="namePriceInCart">Name</h2><!--name of product-->
        <h3 class="namePriceInCart">00</h3><!--presyo ng product-->
        <div>
         <button class="btnInCart">+</button>

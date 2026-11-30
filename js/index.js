@@ -47,9 +47,9 @@ const jollyYumburger = document.getElementById("jollyYumburger")
 let jollibeeMenuItems = [
    jollyChickenjoy, jollySpaghetti, jollyBurgerSteak, jollyBurgerSteakWithRice, jollyChickenNuggets, jollyYumburger
 ]
-let jollyItems=[
-  '<div class="box"><img src="IMG/chickenJoy.jpg" alt="food"><div class="info"><h3>Chicken Joy </h3><div class="priceBtn"><h6>604.00</h6><button type="button" name="add" value="604.00" >Add</button></div></div></div>'
-]//this array is for template of product card
+let jollyItems = [
+ '<div class="item"><div class="itemInfo"><h2 class="namePriceInCart">Jolly Chicken Joy</h2><h3 class="namePriceInCart">P:604</h3></div><div class="count"><h2>count:</h2><h3>1</h3></div><div><button class="btnInCart">+</button><button class="btnInCart">-</button></div></div>'
+];//this array is for template of product card
 let addedToCart=[];
 
 function openShopMenu(menu, shopName){
@@ -172,7 +172,8 @@ else if(menuStatus==="Jollibee"){
 })
 
 function addProductFuncJolly(productId, price){
+   console.log("click")
  let product=jollyItems[productId];
 
- cartItems.innerHTML+=product
+ cartItems.insertAdjacentHTML("beforeend", product)
 }
