@@ -48,7 +48,18 @@ let jollibeeMenuItems = [
    jollyChickenjoy, jollySpaghetti, jollyBurgerSteak, jollyBurgerSteakWithRice, jollyChickenNuggets, jollyYumburger
 ]
 let jollyItems = [
- '<div class="item"><div class="itemInfo"><h2 class="namePriceInCart">Jolly Chicken Joy</h2><h3 class="namePriceInCart">P:604</h3></div><div class="count"><h2>count:</h2><h3>1</h3></div><div><button class="btnInCart">+</button><button class="btnInCart">-</button></div></div>'
+ '<div class="item"><div class="itemInfo"><h2 class="namePriceInCart">Jolly Chicken Joy</h2><h3 class="namePriceInCart">P:98</h3></div><div class="count"><h2>count:</h2><h3>1</h3></div><div><button class="btnInCart">+</button><button class="btnInCart">-</button></div></div>',
+ '<div class="item"><div class="itemInfo"><h2 class="namePriceInCart">Jolly Spaghetti</h2><h3 class="namePriceInCart">P:72</h3></div><div class="count"><h2>count:</h2><h3>1</h3></div><div><button class="btnInCart">+</button><button class="btnInCart">-</button></div></div>',
+  '<div class="item"><div class="itemInfo"><h2 class="namePriceInCart">Jolly Burger Steak</h2><h3 class="namePriceInCart">P:70</h3></div><div class="count"><h2>count:</h2><h3>1</h3></div><div><button class="btnInCart">+</button><button class="btnInCart">-</button></div></div>',
+  '<div class="item"><div class="itemInfo"><h2 class="namePriceInCart">Jolly Burger Steak With Rice</h2><h3 class="namePriceInCart">P:90</h3></div><div class="count"><h2>count:</h2><h3>1</h3></div><div><button class="btnInCart">+</button><button class="btnInCart">-</button></div></div>',
+  '<div class="item"><div class="itemInfo"><h2 class="namePriceInCart">Jolly Chicken Nuggets</h2><h3 class="namePriceInCart">P:106</h3></div><div class="count"><h2>count:</h2><h3>1</h3></div><div><button class="btnInCart">+</button><button class="btnInCart">-</button></div></div>',
+ '<div class="item"><div class="itemInfo"><h2 class="namePriceInCart">Jolly Yumburger</h2><h3 class="namePriceInCart">P:51</h3></div><div class="count"><h2>count:</h2><h3>1</h3></div><div><button class="btnInCart">+</button><button class="btnInCart">-</button></div></div>',
+ '<div class="item"><div class="itemInfo"><h2 class="namePriceInCart">Peach Mango Pie</h2><h3 class="namePriceInCart">P:165</h3></div><div class="count"><h2>count:</h2><h3>1</h3></div><div><button class="btnInCart">+</button><button class="btnInCart">-</button></div></div>',
+ '<div class="item"><div class="itemInfo"><h2 class="namePriceInCart">Jolly Coke Float</h2><h3 class="namePriceInCart">P:80</h3></div><div class="count"><h2>count:</h2><h3>1</h3></div><div><button class="btnInCart">+</button><button class="btnInCart">-</button></div></div>',
+ '<div class="item"><div class="itemInfo"><h2 class="namePriceInCart">Jolly Sundae</h2><h3 class="namePriceInCart">P:54</h3></div><div class="count"><h2>count:</h2><h3>1</h3></div><div><button class="btnInCart">+</button><button class="btnInCart">-</button></div></div>',
+ '<div class="item"><div class="itemInfo"><h2 class="namePriceInCart">Jolly Palabok</h2><h3 class="namePriceInCart">P:159</h3></div><div class="count"><h2>count:</h2><h3>1</h3></div><div><button class="btnInCart">+</button><button class="btnInCart">-</button></div></div>',
+
+
 ];//this array is for template of product card
 let addedToCart=[];
 
